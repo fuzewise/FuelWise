@@ -16,13 +16,13 @@
 ## 📸 Tampilan Aplikasi
 
 ### 1. Kalkulator & Input
-![Kalkulator & Input](https://github.com)
+<img width="794" height="617" alt="Kalkulator & Input" src="https://github.com/user-attachments/assets/b7877dea-d4bf-4b7e-9692-10b194991e69" />
 
 ### 2. Tabel Pencatatan
-![Tabel Pencatatan](https://github.com)
+<img width="796" height="618" alt="Tabel Pencatatan" src="https://github.com/user-attachments/assets/f5cb7521-0e13-4cb9-9892-c5e7dc2923e5" />
 
 ### 3. Grafik Analisis
-![Grafik Analisis](https://github.com)
+<img width="795" height="618" alt="Grafik Analisis" src="https://github.com/user-attachments/assets/861fdd91-4cc1-46ed-a25f-bbf19fe39e26" />
 
 ---
 
